@@ -1,0 +1,27 @@
+# Note: package.json uses the "files" array to explicitly include "src", "bin", and "README.md".
+# This .npmignore acts as an extra layer of defense to prevent accidental publishing of dev files.
+
+# Dependencies
+node_modules/
+
+# Mac OS
+.DS_Store
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+
+# Dev / Test scripts
+test-summary.js
+tests/
+test/
+
+# Local artifacts
+*.aab
+*.apk
+*.keystore
+*.jks
+
+# Logs
+*.log

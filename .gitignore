@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Mac OS
+.DS_Store
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# NPM
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Test files and local testing artifacts
+test-summary.js
+*.aab
+*.apk
+*.keystore
+*.jks
+
+# Logs
+logs/
+*.log

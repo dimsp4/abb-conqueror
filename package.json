@@ -1,0 +1,32 @@
+{
+  "name": "aab-conqueror",
+  "version": "0.1.0",
+  "description": "Extract Android App Bundle (AAB) files and generate universal APK and summary effortlessly",
+  "main": "src/index.js",
+  "bin": {
+    "aab-conqueror": "./bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [
+    "aab",
+    "android",
+    "bundletool",
+    "apk",
+    "extract",
+    "build",
+    "cli"
+  ],
+  "author": "AAB Conqueror Contributors",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ]
+}
